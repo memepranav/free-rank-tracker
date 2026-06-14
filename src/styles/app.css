@@ -1,0 +1,38 @@
+/* interaction + motion styles (ported from the prototype <style> block) */
+@keyframes rtpulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+.rt-pulse { animation: rtpulse 1.3s ease-in-out infinite; }
+
+@keyframes rtblink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+.rt-caret { animation: rtblink 1s steps(1) infinite; color: var(--ink-3); font-weight: 400; margin-left: 1px; }
+
+.rt-hoverrow { transition: background .12s; }
+.rt-hoverrow:hover { background: var(--surface-2); }
+
+.rt-navitem { transition: background .12s, color .12s; }
+.rt-navitem:hover { background: var(--accent-2); }
+
+.rt-suggest { transition: border-color .14s, background .14s; }
+.rt-suggest:hover { border-color: var(--border-strong); background: var(--surface); }
+
+/* modal entrance */
+@keyframes rtmodalpop { from { opacity: 0; transform: translateY(10px) scale(.985); } to { opacity: 1; transform: none; } }
+@keyframes rtfadein { from { opacity: 0; } to { opacity: 1; } }
+.rt-modal { animation: rtmodalpop .22s cubic-bezier(.4,0,.1,1); }
+.rt-backdrop { animation: rtfadein .18s ease; }
+@media (prefers-reduced-motion: reduce) {
+  .rt-modal, .rt-backdrop { animation: none; }
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes slideUp { from { opacity: 0; transform: translateX(-50%) translateY(12px); } to { opacity: 1; transform: translateX(-50%) translateY(0); } }
+
+/* keyword table row hover: tint cells + reveal actions + keep frozen col opaque */
+.rt-kwrow:hover > td { background: var(--surface-2); }
+.rt-kwrow:hover .rt-kwfrozen { background: var(--surface-2) !important; }
+.rt-kwrow:hover .rt-rowactions { opacity: 1 !important; }
+
+.rt-url-link:hover { color: var(--accent) !important; text-decoration: underline; }
+
+input::placeholder, textarea::placeholder { color: var(--ink-3); }
+input:focus, textarea:focus { outline: none; border-color: var(--border-strong); }
+button { font-family: var(--font-ui); }
