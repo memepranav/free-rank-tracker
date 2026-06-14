@@ -16,6 +16,7 @@ The whole identity is one art direction: warm-paper surfaces, **ink as the only 
 
 ## Table of contents
 
+- [Screenshots](#screenshots)
 - [Features](#features)
 - [Tech stack](#tech-stack)
 - [Quick start](#quick-start)
@@ -25,6 +26,26 @@ The whole identity is one art direction: warm-paper surfaces, **ink as the only 
 - [Contributing](#contributing)
 - [Roadmap](#roadmap)
 - [License](#license)
+
+## Screenshots
+
+### Overview
+![Overview](screenshots/overview.png)
+
+### Keywords
+![Keywords](screenshots/keywords.png)
+
+### Competitors
+![Competitors](screenshots/competitors.png)
+
+### Content Gaps
+![Content Gaps](screenshots/content-gap.png)
+
+### Settings
+![Settings](screenshots/settings.png)
+
+### Dark Mode
+![Dark Mode](screenshots/dark-mode.png)
 
 ## Features
 
